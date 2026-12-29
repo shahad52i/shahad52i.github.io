@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shahad Alyamany | Front-End Developer</title>
+  <meta name="description" content="Portfolio of Shahad Alyamany, a front-end developer in Riyadh.">
+  <link rel="stylesheet" href="./style.css">
+  <script src="./sky.js" defer></script>
+  <script src="./script.js" defer></script>
+</head>
+<body id="home">
+  <canvas id="sky" aria-hidden="true"></canvas>
+  <a class="skip" href="#projects" data-i18n="skip">Skip to projects</a>
+
+  <header>
+    <nav aria-label="Main navigation" data-i18n-label="navLabel">
+      <a href="#projects" data-i18n="navProjects">Work</a>
+      <a href="#about" data-i18n="navAbout">About</a>
+      <a href="#contact" data-i18n="navContact">Contact</a>
+    </nav>
+    <button type="button" id="lang-toggle" lang="ar">العربية</button>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <h1 id="hero-title" data-i18n="name">Shahad Alyamany</h1>
+      <div class="hero-foot">
+        <p data-i18n="role">Front-end developer in Riyadh. I turn ideas into websites that are easy to use.</p>
+        <div class="actions">
+          <a class="button primary" href="#projects" data-i18n="viewProjects">See my work</a>
+          <a class="button cv" href="./resume.pdf" download hidden data-i18n="cv">Download CV</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" aria-labelledby="projects-title">
+      <h2 class="visually-hidden" id="projects-title" data-i18n="projectsTitle">Projects</h2>
+
+      <article class="panel white">
+        <div class="text">
+          <p class="kind" data-i18n="coopKind">Cooperative training project</p>
+          <h3 data-i18n="coopTitle">Co-op Training Platform</h3>
+          <p data-i18n="coopText">One place for trainees and their supervisor. I coded both sides, connected the dashboard to Firebase, and added Excel import for trainee records.</p>
+          <p class="stack" dir="ltr">HTML, CSS, JavaScript, Firebase</p>
+          <p class="links"><a href="https://shahad52i.github.io/coop-training-demo/index.html" data-i18n="liveDemo">Try it</a><a href="https://github.com/shahad52i/coop-training-demo" data-i18n="sourceCode">See the code</a></p>
+        </div>
+        <div class="scene coop">
+          <div class="screen" id="screen">
+            <img src="./images/training-admin.png" width="1280" height="800" alt="Supervisor dashboard" class="on">
+            <img src="./images/training-student.png" width="1280" height="800" alt="">
+            <img src="./images/training-home.png" width="1280" height="800" alt="">
+          </div>
+          <div class="tabs" role="group" aria-label="Choose a screen" data-i18n-label="tabsLabel">
+            <button type="button" aria-pressed="true" data-i18n="shotAdmin">Supervisor</button>
+            <button type="button" aria-pressed="false" data-i18n="shotStudent">Trainee</button>
+            <button type="button" aria-pressed="false" data-i18n="shotHome">Home</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="panel navy">
+        <div class="text">
+          <p class="kind" data-i18n="fraudKind">Graduation project</p>
+          <h3>FraudEye</h3>
+          <p data-i18n="fraudText">Not sure about a store link? The app helps you check it. I worked on its interface: scan history, settings, and theme switching.</p>
+          <p class="stack" dir="ltr">Flutter, Dart</p>
+          <p class="links"><a href="https://github.com/FraudEye/FraudEye-System" data-i18n="viewRepo">See it on GitHub</a></p>
+        </div>
+        <div class="scene links-scene" id="lens" dir="ltr" aria-hidden="true">
+          <div class="urls plain"></div>
+          <div class="urls found"></div>
+          <div class="glass"></div>
+        </div>
+      </article>
+
+      <article class="panel blue">
+        <div class="text">
+          <p class="kind" data-i18n="queueKind">AgentX Hackathon, team project</p>
+          <h3>QueueQuest</h3>
+          <p data-i18n="queueText">Waiting for a ride is boring, so our team turned it into short challenges. Organizers can follow the queues and what visitors think.</p>
+          <p class="stack" dir="ltr">Lovable</p>
+          <p class="links"><a href="https://queuequest.lovable.app/" data-i18n="viewPrototype">Try the prototype</a></p>
+        </div>
+        <div class="scene queue" aria-hidden="true"><canvas id="queue"></canvas></div>
+      </article>
+
+      <article class="panel pale">
+        <div class="text">
+          <p class="kind" data-i18n="vrKind">Tuwaiq Academy, 20-hour program</p>
+          <h3 data-i18n="vrTitle">VR Classroom</h3>
+          <p data-i18n="vrText">I built a 3D classroom in Unity and wrote its scripts in C#.</p>
+          <p class="stack" dir="ltr">Unity, C#</p>
+        </div>
+        <div class="scene room-scene" aria-hidden="true"><div class="room" id="room"></div></div>
+      </article>
+    </section>
+
+    <section class="about" id="about">
+      <h2 class="visually-hidden" data-i18n="aboutTitle">About me</h2>
+      <p class="statement" data-i18n="about1">I'm Shahad, a Programming and Web Development graduate. I like building the part of a website that people see and use, and I learn by making things.</p>
+      <dl>
+        <div><dt data-i18n="skWeb">Web</dt><dd dir="ltr">HTML, CSS, JavaScript, PHP</dd></div>
+        <div><dt data-i18n="skMobile">Mobile</dt><dd dir="ltr">Flutter, Dart</dd></div>
+        <div><dt data-i18n="skData">Data</dt><dd dir="ltr">Firebase, Firestore</dd></div>
+        <div><dt data-i18n="skTools">Tools</dt><dd dir="ltr">Git, GitHub, VS Code</dd></div>
+      </dl>
+    </section>
+  </main>
+
+  <footer id="contact">
+    <h2 data-i18n="contactText">I'm looking for an entry-level role in Riyadh, and I'd love to hear from you.</h2>
+    <p class="email"><a dir="ltr" href="mailto:shahad.alyamanyy@gmail.com">shahad.alyamanyy@gmail.com</a></p>
+    <div class="actions">
+      <button type="button" class="button primary" id="copy" data-i18n="copy">Copy email</button>
+      <a class="button" href="https://www.linkedin.com/in/shahad-alyamany-653015341/" data-i18n="linkedin">LinkedIn</a>
+      <a class="button" href="https://github.com/shahad52i">GitHub</a>
+      <a class="button cv" href="./resume.pdf" download hidden data-i18n="cv">Download CV</a>
+    </div>
+  </footer>
+</body>
+</html>
