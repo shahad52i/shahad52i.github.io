@@ -67,7 +67,6 @@ function setLanguage(lang) {
 langToggle.addEventListener("click", () => {
   const next = document.documentElement.lang === "ar" ? "en" : "ar";
   setLanguage(next);
-  try { localStorage.setItem("lang", next); } catch { /* storage is optional */ }
 });
 
 // ---------- Name size ----------
@@ -218,7 +217,5 @@ fetch("./resume.pdf", { method: "HEAD" })
   .catch(() => {});
 
 // ---------- Start ----------
-let savedLanguage = null;
-try { savedLanguage = localStorage.getItem("lang"); } catch { /* storage is optional */ }
-setLanguage(savedLanguage || (navigator.language.startsWith("ar") ? "ar" : "en"));
+setLanguage("en"); // The site always opens in English. The button switches to Arabic.
 document.fonts.ready.then(fitName);
